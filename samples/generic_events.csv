@@ -1,0 +1,6 @@
+timestamp,host,user,source_ip,event,process,path,message
+2026-12-20T04:10:00Z,LAB-PC-07,ahmed.ali,10.10.5.23,process_start,update.exe,C:\Users\ahmed.ali\AppData\Local\Temp\update.exe,Process started from the user temp directory
+2026-12-20T04:11:30Z,LAB-PC-07,ahmed.ali,10.10.5.23,process_start,python3,/tmp/.cache/payload.py,Process started from a hidden cache directory
+2026-12-20T04:12:05Z,LAB-PC-07,ahmed.ali,10.10.5.23,process_start,excel.exe,C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE,Process started from Program Files
+2026-12-20T04:14:20Z,LAB-PC-07,ahmed.ali,10.10.5.23,logon_success,,,Interactive logon from the console
+2026-12-20T04:15:02Z,LAB-PC-07,ahmed.ali,10.10.5.23,process_start,svchost.exe,C:\ProgramData\Microsoft\svchost.exe,Process started from ProgramData
